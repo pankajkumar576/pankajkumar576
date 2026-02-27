@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am currently working on data analysis<br>I am data Analyzer<br>I study from Institutes of technology and Management<br>I am B.tech student<br>
+I am currently working on data analysis<br>I
 
 
 ## 🌐 Socials:
