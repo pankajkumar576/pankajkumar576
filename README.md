@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am currently working on data analysis<br>I
+I am currently working on data analytic<br>I
 
 
 ## 🌐 Socials:
